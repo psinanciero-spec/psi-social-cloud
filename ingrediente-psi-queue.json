@@ -708,7 +708,7 @@
   },
   {
     "dia": 56,
-    "status": "pending",
+    "status": "published",
     "fecha": "2026-11-23",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-23T18:00:00-03:00",
@@ -720,7 +720,8 @@
       "ingrediente-psi/C07_4.jpg",
       "ingrediente-psi/C07_5.jpg"
     ],
-    "pie": "Por qué cuesta pedir ayuda y qué cambia cuando lo hacés.\n\nNo hay premio por hacerlo todo solo. Mandáselo a alguien que lo necesite y contanos qué ayuda estás postergando.\n\n#pedirayuda #emprender #desarrollopersonal #psicologia"
+    "pie": "Por qué cuesta pedir ayuda y qué cambia cuando lo hacés.\n\nNo hay premio por hacerlo todo solo. Mandáselo a alguien que lo necesite y contanos qué ayuda estás postergando.\n\n#pedirayuda #emprender #desarrollopersonal #psicologia",
+    "publicado": "2026-11-28 22:49:36"
   },
   {
     "dia": 57,
