@@ -856,7 +856,7 @@
   },
   {
     "dia": 66,
-    "status": "pending",
+    "status": "published",
     "fecha": "2026-11-23",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-23T21:00:00-03:00",
@@ -864,7 +864,8 @@
     "archivos": [
       "ingrediente-psi/IMG_P30.jpg"
     ],
-    "pie": "El no ya lo tenés. Lo demás, intentalo."
+    "pie": "El no ya lo tenés. Lo demás, intentalo.",
+    "publicado": "2026-11-29 21:05:27"
   },
   {
     "dia": 67,
