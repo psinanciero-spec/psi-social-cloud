@@ -725,7 +725,7 @@
   },
   {
     "dia": 57,
-    "status": "pending",
+    "status": "published",
     "fecha": "2026-11-24",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-24T18:00:00-03:00",
@@ -738,7 +738,8 @@
       "ingrediente-psi/C08_5.jpg",
       "ingrediente-psi/C08_6.jpg"
     ],
-    "pie": "Por qué seguís en el mismo lugar que hace un año y cómo moverte esta semana.\n\nUn paso pequeño, con fecha. ¿Cuál vas a dar? Si querés ordenarlo con nosotros, escribinos ASESORÍA.\n\n#crecimientopersonal #emprender #psicologia #cambio"
+    "pie": "Por qué seguís en el mismo lugar que hace un año y cómo moverte esta semana.\n\nUn paso pequeño, con fecha. ¿Cuál vas a dar? Si querés ordenarlo con nosotros, escribinos ASESORÍA.\n\n#crecimientopersonal #emprender #psicologia #cambio",
+    "publicado": "2026-11-29 21:44:46"
   },
   {
     "dia": 58,
