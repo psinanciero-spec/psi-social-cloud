@@ -743,7 +743,7 @@
   },
   {
     "dia": 58,
-    "status": "pending",
+    "status": "published",
     "fecha": "2026-11-25",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-25T18:00:00-03:00",
@@ -754,7 +754,8 @@
       "ingrediente-psi/C09_3.jpg",
       "ingrediente-psi/C09_4.jpg"
     ],
-    "pie": "Comentá VISIÓN para que te pasemos un video sobre una de las mejores charlas TED para cambiar tu perspectiva."
+    "pie": "Comentá VISIÓN para que te pasemos un video sobre una de las mejores charlas TED para cambiar tu perspectiva.",
+    "publicado": "2026-11-30 21:06:28"
   },
   {
     "dia": 59,
