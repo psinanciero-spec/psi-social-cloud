@@ -898,7 +898,7 @@
   },
   {
     "dia": 69,
-    "status": "pending",
+    "status": "published",
     "fecha": "2026-11-26",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-26T21:00:00-03:00",
@@ -906,7 +906,8 @@
     "archivos": [
       "ingrediente-psi/IMG_P37.jpg"
     ],
-    "pie": "¿En qué nivel de batería estás ahora mismo?"
+    "pie": "¿En qué nivel de batería estás ahora mismo?",
+    "publicado": "2026-12-02 21:05:31"
   },
   {
     "dia": 70,
