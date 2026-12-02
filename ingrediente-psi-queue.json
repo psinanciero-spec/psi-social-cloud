@@ -759,7 +759,7 @@
   },
   {
     "dia": 59,
-    "status": "pending",
+    "status": "published",
     "fecha": "2026-11-26",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-26T18:00:00-03:00",
@@ -770,7 +770,8 @@
       "ingrediente-psi/C10_3.jpg",
       "ingrediente-psi/C10_4.jpg"
     ],
-    "pie": "Patear las cosas capaz es algo de lo que venís acostumbrado y te cuesta salir, pero con cualquiera de estos 5 pilares vas a poder.\n\nEso sí: tiene que ser ahora. No mañana, no en unos días, no la semana que viene. Hoy, al terminar de leer esto, dale el primer paso a eso que venís pateando."
+    "pie": "Patear las cosas capaz es algo de lo que venís acostumbrado y te cuesta salir, pero con cualquiera de estos 5 pilares vas a poder.\n\nEso sí: tiene que ser ahora. No mañana, no en unos días, no la semana que viene. Hoy, al terminar de leer esto, dale el primer paso a eso que venís pateando.",
+    "publicado": "2026-12-02 00:05:34"
   },
   {
     "dia": 60,
