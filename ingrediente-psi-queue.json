@@ -912,7 +912,7 @@
   },
   {
     "dia": 70,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-11-27",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-27T21:00:00-03:00",
@@ -920,7 +920,9 @@
     "archivos": [
       "ingrediente-psi/IMG_A.jpg"
     ],
-    "pie": "¿A quién le preguntaste tu última decisión importante?"
+    "pie": "¿A quién le preguntaste tu última decisión importante?",
+    "lock_run_id": "47201930493:1",
+    "lock_desde": "2026-12-03 21:05:36"
   },
   {
     "dia": 71,
