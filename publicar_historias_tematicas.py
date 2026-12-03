@@ -15,6 +15,7 @@ import time
 import requests
 
 from cupo_diario import hay_cupo, publicados_hoy, CUPO_MAX
+from git_lock import asegurar_commit, reservar_item
 
 TOKEN      = os.environ["PSI_KREA_TOKEN"]
 IG_USER_ID = "27949964061276820"
@@ -90,6 +91,19 @@ def main():
         log(f"Esperando {espera // 60} min {espera % 60} s para no publicar siempre a la misma hora exacta.")
         time.sleep(espera)
 
+    serie_objetivo = nxt["serie"]
+
+    def idx_fn(c):
+        for i, x in enumerate(c):
+            if x["serie"] == serie_objetivo and x["status"] == "pending":
+                return i
+        return None
+
+    cola, idx = reservar_item(QUEUE_FILE, idx_fn, log)
+    if cola is None:
+        return
+    nxt = cola[idx]
+
     ya_hechos = nxt.get("slides_publicados", 0)
     log(f"Serie a publicar: {nxt['serie']} | {len(nxt['archivos'])} slides (ya publicados: {ya_hechos})")
 
@@ -103,8 +117,16 @@ def main():
         if not ok:
             ok_total = False
             cola[idx]["slides_publicados"] = i
+            # Vuelve a 'pending' (no 'publicando') para que la proxima corrida
+            # la retome desde este slide -- si quedara en 'publicando' nadie
+            # la volveria a levantar.
+            cola[idx]["status"] = "pending"
+            cola[idx].pop("lock_run_id", None)
             with open(QUEUE_FILE, "w", encoding="utf-8") as f:
                 json.dump(cola, f, ensure_ascii=False, indent=2)
+            if not asegurar_commit(f"Serie tematica en progreso ({nxt['serie']}, slide {i})"):
+                log("ALERTA: no se pudo guardar el progreso parcial. Puede repetirse este slide "
+                    "en el proximo intento -- revisar a mano si pasa.")
             log(f"FALLO en el slide {i+1}. Se corta la secuencia aca, se reintenta desde ahi la proxima corrida.")
             break
         time.sleep(5)
@@ -116,6 +138,8 @@ def main():
     cola[idx]["publicado"] = time.strftime("%Y-%m-%d %H:%M:%S")
     with open(QUEUE_FILE, "w", encoding="utf-8") as f:
         json.dump(cola, f, ensure_ascii=False, indent=2)
+    if not asegurar_commit(f"Serie tematica de Ingrediente Psi publicada ({nxt['serie']})"):
+        log("ALERTA: se publico en Instagram pero no se pudo guardar el estado final. Revisar a mano.")
 
     log(f"SERIE PUBLICADA OK: {nxt['serie']}")
 

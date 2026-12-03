@@ -114,6 +114,30 @@ for nombre, archivo in COLAS_VENCIDAS:
             "Revisar el log del workflow, puede ser el token o el cupo diario atascado."
             % (nombre, atascados))
 
+# ---- Items trabados en 'publicando' (lock de git no se pudo confirmar) ----
+for nombre, archivo in COLAS_VENCIDAS:
+    if not os.path.exists(archivo):
+        continue
+    with io.open(archivo, encoding="utf-8-sig") as f:
+        cola = json.load(f)
+    trabados = []
+    for x in cola:
+        if x.get("status") != "publicando":
+            continue
+        try:
+            desde = datetime.datetime.strptime(x["lock_desde"], "%Y-%m-%d %H:%M:%S")
+            desde = desde.replace(tzinfo=datetime.timezone.utc)
+        except (KeyError, ValueError):
+            desde = None
+        if desde is None or (AHORA - desde).total_seconds() >= 20 * 60:
+            trabados.append(x.get("dia") or x.get("archivo") or x.get("serie"))
+    if trabados:
+        problemas.append(
+            "**%s**: %d item(s) quedaron en 'publicando' hace mas de 20 min (%s). "
+            "Puede que ya se haya publicado en Instagram pero no se guardo el estado -- "
+            "revisar a mano antes de tocar nada, para no duplicar."
+            % (nombre, len(trabados), ", ".join(str(t) for t in trabados)))
+
 if problemas:
     print("\n".join("- " + p for p in problemas))
     sys.exit(0)

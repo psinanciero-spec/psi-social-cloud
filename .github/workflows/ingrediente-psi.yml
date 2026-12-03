@@ -2,11 +2,12 @@ name: Ingrediente Psi - Publicar posteos
 
 on:
   schedule:
-    # Corre cada hora. Github atrasa los cron varias horas a veces, asi que
-    # horarios fijos (ni con respaldo) no alcanzaban -- quedaban cayendo de
-    # madrugada y se salteaban enteros. El script decide solo: publica si
-    # hay algo vencido, hay cupo, y la hora ARG no es de madrugada.
-    - cron: "0 * * * *"
+    # Respaldo cada 3hs (el horario exacto lo dispara cron-job.org via
+    # workflow_dispatch, ver project_ingrediente_psi_cron_reliability).
+    # Antes era cada hora, pero dos disparos cayendo casi juntos (el propio y
+    # este respaldo) fue lo que causo un posteo duplicado el 02-03/12 -- menos
+    # frecuencia baja la chance de que se crucen sin perder la red de seguridad.
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 permissions:

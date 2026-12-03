@@ -2,8 +2,8 @@ name: Ingrediente Psi - Publicar frases
 
 on:
   schedule:
-    # Corre cada hora (ver ingrediente-psi.yml para el porque).
-    - cron: "0 * * * *"
+    # Respaldo cada 3hs (ver ingrediente-psi.yml para el porque).
+    - cron: "0 */3 * * *"
   workflow_dispatch:
 
 permissions:

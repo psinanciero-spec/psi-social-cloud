@@ -16,6 +16,7 @@ import time
 import requests
 
 from cupo_diario import hay_cupo, publicados_hoy, CUPO_MAX
+from git_lock import asegurar_commit, reservar_item
 
 TOKEN      = os.environ["PSI_KREA_TOKEN"]
 IG_USER_ID = "27949964061276820"
@@ -66,6 +67,19 @@ def main():
         log(f"Esperando {espera // 60} min {espera % 60} s para no publicar siempre a la misma hora exacta.")
         time.sleep(espera)
 
+    archivo_objetivo = nxt["archivo"]
+
+    def idx_fn(c):
+        for i, x in enumerate(c):
+            if x["archivo"] == archivo_objetivo and x["status"] == "pending":
+                return i
+        return None
+
+    cola, idx = reservar_item(QUEUE_FILE, idx_fn, log)
+    if cola is None:
+        return
+    nxt = cola[idx]
+
     url = RAW_BASE + nxt["archivo"]
     log(f"Frase a publicar: {nxt['fecha']} {nxt['hora_argentina']} | {url}")
 
@@ -95,13 +109,16 @@ def main():
         time.sleep(20)
 
     if not published:
-        log("FALLO la publicacion. Se reintenta la proxima corrida.")
+        log("FALLO la publicacion. Queda reservada (status 'publicando') para revisar a mano -- "
+            "no se reintenta sola, para no arriesgar un duplicado.")
         sys.exit(1)
 
     cola[idx]["status"] = "published"
     cola[idx]["publicado"] = time.strftime("%Y-%m-%d %H:%M:%S")
     with open(QUEUE_FILE, "w", encoding="utf-8") as f:
         json.dump(cola, f, ensure_ascii=False, indent=2)
+    if not asegurar_commit(f"Frase de Ingrediente Psi publicada ({nxt['archivo']})"):
+        log("ALERTA: se publico en Instagram pero no se pudo guardar el estado final. Revisar a mano.")
 
     quedan = sum(1 for x in cola if x["status"] == "pending")
     log(f"Cola actualizada. Frases pendientes: {quedan}")
