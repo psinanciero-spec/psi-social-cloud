@@ -775,7 +775,7 @@
   },
   {
     "dia": 60,
-    "status": "pending",
+    "status": "published",
     "fecha": "2026-11-27",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-27T18:00:00-03:00",
@@ -786,7 +786,8 @@
       "ingrediente-psi/C11_3.jpg",
       "ingrediente-psi/C11_4.jpg"
     ],
-    "pie": "Es muy difícil arrancar un proyecto si no tenés en claro al menos estos aspectos.\n\nNo necesitás saberlo todo. Solo una idea con claridad y un marco para dar los primeros pasos más tranquilo.\n\nSi necesitás ayuda para dar esos pasos en tu emprendimiento, escribinos."
+    "pie": "Es muy difícil arrancar un proyecto si no tenés en claro al menos estos aspectos.\n\nNo necesitás saberlo todo. Solo una idea con claridad y un marco para dar los primeros pasos más tranquilo.\n\nSi necesitás ayuda para dar esos pasos en tu emprendimiento, escribinos.",
+    "publicado": "2026-12-03 00:16:45"
   },
   {
     "dia": 61,
