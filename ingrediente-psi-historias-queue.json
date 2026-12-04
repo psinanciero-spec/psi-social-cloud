@@ -428,15 +428,13 @@
   },
   {
     "dia": 58,
-    "status": "publicando",
+    "status": "pending",
     "fecha": "2026-11-21",
     "hora_argentina": "20:30",
     "publicar_en": "2026-11-21T20:30:00-03:00",
     "archivos": [
       "ingrediente-psi/C09_1.jpg"
-    ],
-    "lock_run_id": "47145330432:1",
-    "lock_desde": "2026-12-03 16:06:25"
+    ]
   },
   {
     "dia": 59,
@@ -530,15 +528,13 @@
   },
   {
     "dia": 68,
-    "status": "publicando",
+    "status": "pending",
     "fecha": "2026-11-21",
     "hora_argentina": "20:30",
     "publicar_en": "2026-11-21T20:30:00-03:00",
     "archivos": [
       "ingrediente-psi/IMG_P32.jpg"
-    ],
-    "lock_run_id": "47201925824:1",
-    "lock_desde": "2026-12-03 21:05:44"
+    ]
   },
   {
     "dia": 69,

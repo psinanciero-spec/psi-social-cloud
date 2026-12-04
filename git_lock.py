@@ -66,13 +66,16 @@ def reservar_item(queue_file, idx_fn, log):
             "Se reintenta en la proxima corrida.")
         return None, None
 
-    # Releer para confirmar que el lock quedo con nuestro run_id (y no el de
-    # otra corrida que haya ganado la carrera de push).
+    # Releer para confirmar que el lock quedo con nuestro run_id. OJO: no se
+    # puede volver a usar idx_fn aqui -- filtra por status=="pending" y el
+    # item ya quedo en "publicando", asi que nunca lo volveria a encontrar
+    # (eso tenia todo trabado: todas las corridas abortaban creyendo que
+    # otra les habia ganado el lock, cuando en realidad era el propio). Se
+    # confirma por indice, que no cambia entre la escritura y esta relectura.
     with open(queue_file, encoding="utf-8-sig") as f:
         cola = json.load(f)
-    idx2 = idx_fn(cola)
-    if idx2 is None or cola[idx2].get("lock_run_id") != run_id:
+    if idx >= len(cola) or cola[idx].get("lock_run_id") != run_id:
         log("Otra corrida se adelanto con el lock de este item. Se aborta sin publicar.")
         return None, None
 
-    return cola, idx2
+    return cola, idx

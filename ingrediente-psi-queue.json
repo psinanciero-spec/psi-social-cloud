@@ -791,7 +791,7 @@
   },
   {
     "dia": 61,
-    "status": "publicando",
+    "status": "pending",
     "fecha": "2026-11-28",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-28T18:00:00-03:00",
@@ -802,9 +802,7 @@
       "ingrediente-psi/C12_3.jpg",
       "ingrediente-psi/C12_4.jpg"
     ],
-    "pie": "Evitar una tarea cansa más que hacerla. Lo venimos repitiendo, pero una cosa es leerlo y otra es sentir cómo te cambia la cabeza.\n\nComentá PUEDO si querés recibir un video que te va a cambiar la cabeza con respecto a dejar de patear tus tareas.",
-    "lock_run_id": "47232410136:1",
-    "lock_desde": "2026-12-04 00:05:34"
+    "pie": "Evitar una tarea cansa más que hacerla. Lo venimos repitiendo, pero una cosa es leerlo y otra es sentir cómo te cambia la cabeza.\n\nComentá PUEDO si querés recibir un video que te va a cambiar la cabeza con respecto a dejar de patear tus tareas."
   },
   {
     "dia": 62,
@@ -914,7 +912,7 @@
   },
   {
     "dia": 70,
-    "status": "publicando",
+    "status": "pending",
     "fecha": "2026-11-27",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-27T21:00:00-03:00",
@@ -922,9 +920,7 @@
     "archivos": [
       "ingrediente-psi/IMG_A.jpg"
     ],
-    "pie": "¿A quién le preguntaste tu última decisión importante?",
-    "lock_run_id": "47201930493:1",
-    "lock_desde": "2026-12-03 21:05:36"
+    "pie": "¿A quién le preguntaste tu última decisión importante?"
   },
   {
     "dia": 71,
