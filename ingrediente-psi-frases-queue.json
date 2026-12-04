@@ -565,7 +565,9 @@
     "publicar_en": "2026-12-03T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/117_Samuel_Beckett.png",
     "pie": "Fallar no es el problema, repetir el mismo error sin aprender nada sí lo es. La idea no es fallar menos, es fallar con más información cada vez.\n\n¿Tu último fracaso te dejó algo que vas a hacer distinto?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "47351056603:1",
+    "lock_desde": "2026-12-04 14:27:31"
   },
   {
     "fecha": "2026-12-04",
