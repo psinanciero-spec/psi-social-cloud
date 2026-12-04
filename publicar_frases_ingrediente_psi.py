@@ -71,7 +71,7 @@ def main():
 
     def idx_fn(c):
         for i, x in enumerate(c):
-            if x["archivo"] == archivo_objetivo and x["status"] == "pending":
+            if x["archivo"] == archivo_objetivo:
                 return i
         return None
 

@@ -95,7 +95,7 @@ def main():
 
     def idx_fn(c):
         for i, x in enumerate(c):
-            if x["serie"] == serie_objetivo and x["status"] == "pending":
+            if x["serie"] == serie_objetivo:
                 return i
         return None
 

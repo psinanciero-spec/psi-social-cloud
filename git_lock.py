@@ -41,7 +41,14 @@ def asegurar_commit(mensaje, intentos=3):
 
 
 def reservar_item(queue_file, idx_fn, log):
-    """idx_fn(cola) -> indice del item a reservar, o None si no esta.
+    """idx_fn(cola) -> indice del item a reservar, o None si no esta. OJO:
+    idx_fn debe ubicar el item SOLO por su identidad (dia/archivo/serie),
+    nunca por status -- se llama dos veces, y la segunda vez el item ya
+    esta en "publicando" (recien puesto por esta misma corrida). Filtrar
+    por status=="pending" ahi hace que nunca se vuelva a encontrar y que
+    toda corrida aborte creyendo que "otra corrida se adelanto" (asi
+    quedaron trabadas las 4 colas el 03-04/12/2026).
+
     Relee el archivo, marca 'publicando' con el run id de esta corrida,
     intenta asegurarlo, y vuelve a leer para confirmar que el lock es
     nuestro (por si otra corrida gano la carrera). Devuelve (cola, idx)
@@ -66,16 +73,15 @@ def reservar_item(queue_file, idx_fn, log):
             "Se reintenta en la proxima corrida.")
         return None, None
 
-    # Releer para confirmar que el lock quedo con nuestro run_id. OJO: no se
-    # puede volver a usar idx_fn aqui -- filtra por status=="pending" y el
-    # item ya quedo en "publicando", asi que nunca lo volveria a encontrar
-    # (eso tenia todo trabado: todas las corridas abortaban creyendo que
-    # otra les habia ganado el lock, cuando en realidad era el propio). Se
-    # confirma por indice, que no cambia entre la escritura y esta relectura.
+    # Releer para confirmar que el lock quedo con nuestro run_id (por si otra
+    # corrida gano la carrera de push). Se vuelve a ubicar el item con el
+    # mismo idx_fn -- funciona porque idx_fn ubica por identidad, no por
+    # status, asi que encuentra el item aunque ya este en "publicando".
     with open(queue_file, encoding="utf-8-sig") as f:
         cola = json.load(f)
-    if idx >= len(cola) or cola[idx].get("lock_run_id") != run_id:
+    idx2 = idx_fn(cola)
+    if idx2 is None or cola[idx2].get("lock_run_id") != run_id:
         log("Otra corrida se adelanto con el lock de este item. Se aborta sin publicar.")
         return None, None
 
-    return cola, idx
+    return cola, idx2

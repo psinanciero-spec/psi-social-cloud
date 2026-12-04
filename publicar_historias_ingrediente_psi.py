@@ -75,7 +75,7 @@ def main():
 
     def idx_fn(c):
         for i, x in enumerate(c):
-            if x["dia"] == dia_objetivo and x["status"] == "pending":
+            if x["dia"] == dia_objetivo:
                 return i
         return None
 
@@ -84,7 +84,8 @@ def main():
         return
     nxt = cola[idx]
 
-    url = RAW_BASE + nxt["archivo"]
+    archivo = nxt.get("archivo") or nxt["archivos"][0]
+    url = RAW_BASE + archivo
     log(f"Historia a publicar: dia {nxt['dia']} | {url}")
 
     r = requests.post(f"{GRAPH}/{IG_USER_ID}/media", data={
