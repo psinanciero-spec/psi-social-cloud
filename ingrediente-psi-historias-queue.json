@@ -531,7 +531,7 @@
   },
   {
     "dia": 68,
-    "status": "publicando",
+    "status": "published",
     "fecha": "2026-11-21",
     "hora_argentina": "20:30",
     "publicar_en": "2026-11-21T20:30:00-03:00",
@@ -539,7 +539,8 @@
       "ingrediente-psi/IMG_P32.jpg"
     ],
     "lock_run_id": "47424217175:1",
-    "lock_desde": "2026-12-04 21:06:28"
+    "lock_desde": "2026-12-04 21:06:28",
+    "publicado": "2026-12-04 21:06:41"
   },
   {
     "dia": 69,
