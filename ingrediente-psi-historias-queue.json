@@ -428,7 +428,7 @@
   },
   {
     "dia": 58,
-    "status": "publicando",
+    "status": "published",
     "fecha": "2026-11-21",
     "hora_argentina": "20:30",
     "publicar_en": "2026-11-21T20:30:00-03:00",
@@ -436,7 +436,8 @@
       "ingrediente-psi/C09_1.jpg"
     ],
     "lock_run_id": "47371025115:1",
-    "lock_desde": "2026-12-04 16:11:37"
+    "lock_desde": "2026-12-04 16:11:37",
+    "publicado": "2026-12-04 16:11:53"
   },
   {
     "dia": 59,
