@@ -791,7 +791,7 @@
   },
   {
     "dia": 61,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-11-28",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-28T18:00:00-03:00",
@@ -802,7 +802,9 @@
       "ingrediente-psi/C12_3.jpg",
       "ingrediente-psi/C12_4.jpg"
     ],
-    "pie": "Evitar una tarea cansa más que hacerla. Lo venimos repitiendo, pero una cosa es leerlo y otra es sentir cómo te cambia la cabeza.\n\nComentá PUEDO si querés recibir un video que te va a cambiar la cabeza con respecto a dejar de patear tus tareas."
+    "pie": "Evitar una tarea cansa más que hacerla. Lo venimos repitiendo, pero una cosa es leerlo y otra es sentir cómo te cambia la cabeza.\n\nComentá PUEDO si querés recibir un video que te va a cambiar la cabeza con respecto a dejar de patear tus tareas.",
+    "lock_run_id": "47232410136:1",
+    "lock_desde": "2026-12-04 00:05:34"
   },
   {
     "dia": 62,
