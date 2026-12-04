@@ -33,10 +33,19 @@ COLAS = [
     ("Psi Financiero reels", "psi-reels-queue.json", 1, 4),
 ]
 
+# (env, nombre, fecha de renovacion o None si no vence, URL para chequear que vive)
 TOKENS = [
-    ("DIAMOND_IG_TOKEN", "Diamond (@diamondcleaning.gc)", "2026-10-15"),
-    ("PSI_FIN_TOKEN", "Psi Financiero (@psi.financiero)", "2026-10-25"),
-    ("PSI_KREA_TOKEN", "Ingrediente Psi (@psi.krea)", "2026-12-06"),
+    ("DIAMOND_IG_TOKEN", "Diamond (@diamondcleaning.gc)", "2026-10-15",
+     "https://graph.instagram.com/v21.0/me"),
+    ("PSI_FIN_TOKEN", "Psi Financiero (@psi.financiero)", "2026-10-25",
+     "https://graph.instagram.com/v21.0/me"),
+    # Token de usuario del sistema (nunca vence) desde el 04/12/2026 -- antes
+    # era un token de Instagram Login que habia que renovar cada ~60 dias.
+    # Usa graph.facebook.com y el ID de cuenta de negocio (17841468844385687),
+    # no el ID de graph.instagram.com (27949964061276820) que usaban los
+    # publicadores antes de ese cambio.
+    ("PSI_KREA_TOKEN", "Ingrediente Psi (@psi.krea)", None,
+     "https://graph.facebook.com/v21.0/17841468844385687"),
 ]
 
 # Colas de Ingrediente Psi: no se recargan (calendario fijo), pero si quedan
@@ -67,12 +76,12 @@ for nombre, archivo, porDia, minimo in COLAS:
             % (nombre, quedan, dias))
 
 # ---- Tokens ----
-for env, nombre, renovar in TOKENS:
+for env, nombre, renovar, check_url in TOKENS:
     token = os.environ.get(env)
     if not token:
         continue
     try:
-        r = requests.get("https://graph.instagram.com/v21.0/me",
+        r = requests.get(check_url,
                          params={"fields": "id,username", "access_token": token},
                          timeout=30)
         if "username" not in r.json():

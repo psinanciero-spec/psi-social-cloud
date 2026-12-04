@@ -18,9 +18,9 @@ from cupo_diario import hay_cupo, publicados_hoy, CUPO_MAX
 from git_lock import asegurar_commit, reservar_item
 
 TOKEN      = os.environ["PSI_KREA_TOKEN"]
-IG_USER_ID = "27949964061276820"
+IG_USER_ID = "17841468844385687"
 QUEUE_FILE = "ingrediente-psi-historias-tematicas-queue.json"
-GRAPH      = "https://graph.instagram.com/v21.0"
+GRAPH      = "https://graph.facebook.com/v21.0"
 RAW_BASE   = "https://raw.githubusercontent.com/psinanciero-spec/psi-social-cloud/main/"
 
 ARG = datetime.timezone(datetime.timedelta(hours=-3))
