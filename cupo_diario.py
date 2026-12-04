@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Tope diario COMPARTIDO entre las 3 colas de Ingrediente Psi (posteos,
-historias y frases). Sin esto, si las tres colas tienen algo pendiente el
-mismo dia, la cuenta podria recibir hasta 5 publicaciones en un dia -- mas
-de lo que le hizo falta a Diamond para que Instagram le pusiera un
-checkpoint el 01-04/10/2026.
+Tope diario COMPARTIDO entre las 4 colas de Ingrediente Psi (posteos,
+historias, frases y series tematicas). Sin esto, si las cuatro colas
+tienen algo pendiente el mismo dia, la cuenta podria recibir varias
+publicaciones de mas -- mas de lo que le hizo falta a Diamond para que
+Instagram le pusiera un checkpoint el 01-04/10/2026.
 
-CUPO_MAX es el techo duro: ningun dia, sumando las 3 colas, se publica
+CUPO_MAX es el techo duro: ningun dia, sumando las 4 colas, se publica
 mas que eso. Si ya se llego al tope, el publicador de turno espera a la
 proxima corrida (no se pierde nada, solo se corre un dia).
 """
