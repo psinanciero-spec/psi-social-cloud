@@ -587,7 +587,9 @@
     "publicar_en": "2026-12-04T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/119_Thomas_Edison.png",
     "pie": "La inspiración dura un segundo. Sostener el proyecto durante las semanas aburridas, repetitivas, donde nadie te está mirando, es lo que realmente lo saca adelante.\n\n¿En qué proyecto te falta más transpiración que inspiración?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "47533427287:1",
+    "lock_desde": "2026-12-05 15:20:30"
   },
   {
     "fecha": "2026-12-05",
