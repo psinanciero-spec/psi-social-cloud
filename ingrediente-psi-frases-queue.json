@@ -576,9 +576,10 @@
     "publicar_en": "2026-12-04T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/118_Thomas_Watson.png",
     "pie": "Si querés más éxitos, necesitás más intentos, y más intentos significan más fracasos en el camino. No son cosas opuestas, van juntas.\n\n¿Estás evitando intentar más por miedo a fallar más?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "47512185459:1",
-    "lock_desde": "2026-12-05 11:05:57"
+    "lock_desde": "2026-12-05 11:05:57",
+    "publicado": "2026-12-05 11:06:12"
   },
   {
     "fecha": "2026-12-04",
