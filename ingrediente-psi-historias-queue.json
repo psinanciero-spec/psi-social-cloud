@@ -441,13 +441,15 @@
   },
   {
     "dia": 59,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-11-22",
     "hora_argentina": "20:30",
     "publicar_en": "2026-11-22T20:30:00-03:00",
     "archivos": [
       "ingrediente-psi/C10_1.jpg"
-    ]
+    ],
+    "lock_run_id": "47533812695:1",
+    "lock_desde": "2026-12-05 15:13:00"
   },
   {
     "dia": 60,
