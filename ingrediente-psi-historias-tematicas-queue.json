@@ -410,9 +410,10 @@
       "historias-tematicas-ingrediente-psi/Plan_perfecto_va_a_fallar__01_4.jpg",
       "historias-tematicas-ingrediente-psi/Plan_perfecto_va_a_fallar__01_5.jpg"
     ],
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "47533638694:1",
-    "lock_desde": "2026-12-05 15:17:12"
+    "lock_desde": "2026-12-05 15:17:12",
+    "publicado": "2026-12-05 15:18:31"
   },
   {
     "serie": "Ley_de_Parkinson",
