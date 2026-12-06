@@ -97,7 +97,7 @@ def main():
             f"tope diario {MAX_POSTEOS_POR_DIA}. Se reintenta en la proxima corrida.")
         return
 
-    if not hay_cupo():
+    if not hay_cupo(es_posteo=True):
         log(f"Cupo diario alcanzado ({publicados_hoy()}/{CUPO_MAX} entre posteos+historias+frases). Se reintenta manana.")
         return
 
