@@ -930,7 +930,7 @@
   },
   {
     "dia": 71,
-    "status": "publicando",
+    "status": "published",
     "fecha": "2026-11-28",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-28T21:00:00-03:00",
@@ -940,7 +940,8 @@
     ],
     "pie": "¿Qué vas a hacer hoy que sí puede cambiar todo?",
     "lock_run_id": "47701086521:1",
-    "lock_desde": "2026-12-06 21:06:29"
+    "lock_desde": "2026-12-06 21:06:29",
+    "publicado": "2026-12-06 21:06:46"
   },
   {
     "dia": 72,
