@@ -427,6 +427,8 @@
       "historias-tematicas-ingrediente-psi/Ley_de_Parkinson__01_4.jpg",
       "historias-tematicas-ingrediente-psi/Ley_de_Parkinson__01_5.jpg"
     ],
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "47664183347:1",
+    "lock_desde": "2026-12-06 15:12:55"
   }
 ]
