@@ -930,7 +930,7 @@
   },
   {
     "dia": 71,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-11-28",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-28T21:00:00-03:00",
@@ -938,7 +938,9 @@
     "archivos": [
       "ingrediente-psi/IMG_P31.jpg"
     ],
-    "pie": "¿Qué vas a hacer hoy que sí puede cambiar todo?"
+    "pie": "¿Qué vas a hacer hoy que sí puede cambiar todo?",
+    "lock_run_id": "47701086521:1",
+    "lock_desde": "2026-12-06 21:06:29"
   },
   {
     "dia": 72,
