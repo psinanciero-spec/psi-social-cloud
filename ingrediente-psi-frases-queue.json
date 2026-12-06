@@ -598,9 +598,10 @@
     "publicar_en": "2026-12-05T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/120_Arianna_Huffington.png",
     "pie": "Tratamos al fracaso como si fuera lo contrario al éxito, cuando en realidad es un tramo del mismo camino. El problema no es fracasar, es pararse ahí y no seguir.\n\n¿En qué fracaso te quedaste parado en lugar de seguir caminando?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "47641409675:1",
-    "lock_desde": "2026-12-06 11:06:33"
+    "lock_desde": "2026-12-06 11:06:33",
+    "publicado": "2026-12-06 11:06:50"
   },
   {
     "fecha": "2026-12-05",
