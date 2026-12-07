@@ -620,9 +620,10 @@
     "publicar_en": "2026-12-06T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/122_Angela_Duckworth.png",
     "pie": "Arrancar entusiasmado lo hace cualquiera. Sostener eso cuando ya no hay nada de nuevo ni de lindo, ahí es donde se separa el proyecto que avanza del que queda a medias.\n\n¿Qué proyecto tuyo perdió el entusiasmo inicial y necesita resistencia ahora?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "47805667753:1",
-    "lock_desde": "2026-12-07 11:07:00"
+    "lock_desde": "2026-12-07 11:07:00",
+    "publicado": "2026-12-07 11:07:17"
   },
   {
     "fecha": "2026-12-06",
