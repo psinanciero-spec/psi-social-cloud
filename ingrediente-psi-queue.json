@@ -809,7 +809,7 @@
   },
   {
     "dia": 62,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-11-29",
     "hora_argentina": "18:00",
     "publicar_en": "2026-11-29T18:00:00-03:00",
@@ -820,7 +820,9 @@
       "ingrediente-psi/C13_3.jpg",
       "ingrediente-psi/C13_4.jpg"
     ],
-    "pie": "No tenés que hacerlo todo perfecto. Pero sí entender que hay etapas.\n\n¿Cuál de estas 4 fases te resonó más? Contanos en los comentarios."
+    "pie": "No tenés que hacerlo todo perfecto. Pero sí entender que hay etapas.\n\n¿Cuál de estas 4 fases te resonó más? Contanos en los comentarios.",
+    "lock_run_id": "47884061744:1",
+    "lock_desde": "2026-12-07 18:03:06"
   },
   {
     "dia": 63,
