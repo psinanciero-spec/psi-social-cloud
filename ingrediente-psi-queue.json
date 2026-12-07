@@ -948,7 +948,7 @@
   },
   {
     "dia": 72,
-    "status": "publicando",
+    "status": "published",
     "fecha": "2026-11-29",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-29T21:00:00-03:00",
@@ -958,7 +958,8 @@
     ],
     "pie": "¿Estás en el lugar correcto para que te vean?",
     "lock_run_id": "47917819182:1",
-    "lock_desde": "2026-12-07 21:08:14"
+    "lock_desde": "2026-12-07 21:08:14",
+    "publicado": "2026-12-07 21:08:28"
   },
   {
     "dia": 73,
