@@ -642,7 +642,9 @@
     "publicar_en": "2026-12-07T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/124_Seneca.png",
     "pie": "Le echamos la culpa a que algo es 'difícil' cuando en realidad el problema es que no nos animamos a intentarlo. Lo difícil muchas veces es una excusa más cómoda que el miedo.\n\n¿Qué llamás 'difícil' cuando en realidad es miedo a intentarlo?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "47958757369:1",
+    "lock_desde": "2026-12-08 01:06:47"
   },
   {
     "fecha": "2026-12-07",
