@@ -963,7 +963,7 @@
   },
   {
     "dia": 73,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-11-30",
     "hora_argentina": "21:00",
     "publicar_en": "2026-11-30T21:00:00-03:00",
@@ -971,7 +971,9 @@
     "archivos": [
       "ingrediente-psi/IMG_P34.jpg"
     ],
-    "pie": "¿Cuál de los dos círculos es el tuyo hoy?"
+    "pie": "¿Cuál de los dos círculos es el tuyo hoy?",
+    "lock_run_id": "48118353638:1",
+    "lock_desde": "2026-12-08 17:48:56"
   },
   {
     "dia": 74,
