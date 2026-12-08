@@ -664,7 +664,9 @@
     "publicar_en": "2026-12-08T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/126_Elon_Musk.png",
     "pie": "Cuando algo te importa de verdad, seguís aunque las cuentas no te den a favor todavía. Esperar a que todo esté a favor antes de moverte es la forma más común de no moverse nunca.\n\n¿Qué estás esperando que 'las probabilidades mejoren' para arrancar?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "48160548439:1",
+    "lock_desde": "2026-12-08 21:22:16"
   },
   {
     "fecha": "2026-12-08",
