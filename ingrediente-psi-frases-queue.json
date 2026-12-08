@@ -653,7 +653,9 @@
     "publicar_en": "2026-12-07T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/125_Steven_Pressfield.png",
     "pie": "Cuanto más te importa algo, más resistencia interna vas a sentir para hacerlo. No es una señal de que no podés, es una señal de que te importa de verdad.\n\n¿A qué le tenés más resistencia justamente porque te importa mucho?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "48045356408:1",
+    "lock_desde": "2026-12-08 11:10:45"
   },
   {
     "fecha": "2026-12-08",
