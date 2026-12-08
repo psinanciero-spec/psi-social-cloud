@@ -978,7 +978,7 @@
   },
   {
     "dia": 74,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-12-01",
     "hora_argentina": "21:00",
     "publicar_en": "2026-12-01T21:00:00-03:00",
@@ -986,7 +986,9 @@
     "archivos": [
       "ingrediente-psi/IMG_D.jpg"
     ],
-    "pie": "¿Cuántos de estos 10 tenés vos?"
+    "pie": "¿Cuántos de estos 10 tenés vos?",
+    "lock_run_id": "48160151722:1",
+    "lock_desde": "2026-12-08 21:11:18"
   },
   {
     "dia": 75,
