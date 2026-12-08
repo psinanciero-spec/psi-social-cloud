@@ -978,7 +978,7 @@
   },
   {
     "dia": 74,
-    "status": "publicando",
+    "status": "published",
     "fecha": "2026-12-01",
     "hora_argentina": "21:00",
     "publicar_en": "2026-12-01T21:00:00-03:00",
@@ -988,7 +988,8 @@
     ],
     "pie": "¿Cuántos de estos 10 tenés vos?",
     "lock_run_id": "48160151722:1",
-    "lock_desde": "2026-12-08 21:11:18"
+    "lock_desde": "2026-12-08 21:11:18",
+    "publicado": "2026-12-08 21:11:32"
   },
   {
     "dia": 75,
