@@ -993,7 +993,7 @@
   },
   {
     "dia": 75,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-12-02",
     "hora_argentina": "21:00",
     "publicar_en": "2026-12-02T21:00:00-03:00",
@@ -1001,7 +1001,9 @@
     "archivos": [
       "ingrediente-psi/IMG_P36.jpg"
     ],
-    "pie": "¿En qué estás gastando tu energía hoy?"
+    "pie": "¿En qué estás gastando tu energía hoy?",
+    "lock_run_id": "48388849607:1",
+    "lock_desde": "2026-12-09 20:01:41"
   },
   {
     "dia": 76,
