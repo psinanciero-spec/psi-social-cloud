@@ -1008,7 +1008,7 @@
   },
   {
     "dia": 76,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-12-03",
     "hora_argentina": "21:00",
     "publicar_en": "2026-12-03T21:00:00-03:00",
@@ -1016,7 +1016,9 @@
     "archivos": [
       "ingrediente-psi/IMG_E.jpg"
     ],
-    "pie": "¿A qué le tenés que decir que no esta semana?"
+    "pie": "¿A qué le tenés que decir que no esta semana?",
+    "lock_run_id": "48404067711:1",
+    "lock_desde": "2026-12-09 21:06:59"
   },
   {
     "dia": 77,
