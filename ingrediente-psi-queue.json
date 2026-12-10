@@ -1023,7 +1023,7 @@
   },
   {
     "dia": 77,
-    "status": "publicando",
+    "status": "published",
     "fecha": "2026-12-04",
     "hora_argentina": "21:00",
     "publicar_en": "2026-12-04T21:00:00-03:00",
@@ -1033,7 +1033,8 @@
     ],
     "pie": "Actitud, acciones, y lo demás. ¿Dónde está tu foco hoy?",
     "lock_run_id": "48646336311:1",
-    "lock_desde": "2026-12-10 21:01:28"
+    "lock_desde": "2026-12-10 21:01:28",
+    "publicado": "2026-12-10 21:01:45"
   },
   {
     "dia": 78,
