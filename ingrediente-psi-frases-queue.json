@@ -697,9 +697,10 @@
     "publicar_en": "2026-12-09T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/129_Principiante.png",
     "pie": "No arrancar algo por no ser bueno todavía es pedirte el resultado antes que el proceso. Nadie empieza siendo excelente, eso se construye haciendo.\n\n¿Qué no empezaste todavía por miedo a no ser bueno de entrada?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "48444644497:1",
-    "lock_desde": "2026-12-10 01:06:26"
+    "lock_desde": "2026-12-10 01:06:26",
+    "publicado": "2026-12-10 01:06:42"
   },
   {
     "fecha": "2026-12-10",
