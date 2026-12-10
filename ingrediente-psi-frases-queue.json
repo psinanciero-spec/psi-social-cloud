@@ -708,9 +708,10 @@
     "publicar_en": "2026-12-10T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/130_Alan_Kay.png",
     "pie": "Predecir el futuro no sirve de mucho si después no hacés nada con esa predicción. La única forma real de anticiparte es construir vos la versión que querés ver.\n\n¿Qué futuro estás esperando que pase en vez de empezar a construirlo?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "48530842945:1",
-    "lock_desde": "2026-12-10 11:01:39"
+    "lock_desde": "2026-12-10 11:01:39",
+    "publicado": "2026-12-10 11:01:58"
   },
   {
     "fecha": "2026-12-10",
