@@ -730,9 +730,10 @@
     "publicar_en": "2026-12-11T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/132_Maya_Angelou.png",
     "pie": "La creatividad no se gasta usándola, se atrofia guardándola. Cuanto más la ejercitás, más fácil te sale.\n\n¿Hace cuánto no probás algo creativo solo por probar, sin la presión de que salga bien?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "48768893002:1",
-    "lock_desde": "2026-12-11 11:01:28"
+    "lock_desde": "2026-12-11 11:01:28",
+    "publicado": "2026-12-11 11:01:43"
   },
   {
     "fecha": "2026-12-11",
