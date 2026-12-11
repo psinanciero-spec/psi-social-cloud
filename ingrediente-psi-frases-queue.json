@@ -719,9 +719,10 @@
     "publicar_en": "2026-12-10T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/131_Steve_Jobs.png",
     "pie": "La creatividad casi nunca es una idea de la nada. Es conectar dos cosas que ya conocías pero que nunca habías puesto una al lado de la otra.\n\n¿Qué dos cosas tuyas, de áreas distintas, todavía no conectaste?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "48686457198:1",
-    "lock_desde": "2026-12-11 01:01:28"
+    "lock_desde": "2026-12-11 01:01:28",
+    "publicado": "2026-12-11 01:01:46"
   },
   {
     "fecha": "2026-12-11",
