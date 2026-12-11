@@ -1038,7 +1038,7 @@
   },
   {
     "dia": 78,
-    "status": "pending",
+    "status": "publicando",
     "fecha": "2026-12-05",
     "hora_argentina": "21:00",
     "publicar_en": "2026-12-05T21:00:00-03:00",
@@ -1046,6 +1046,8 @@
     "archivos": [
       "ingrediente-psi/IMG_P35.jpg"
     ],
-    "pie": "¿Mejoraste algo esta semana, aunque sea poco?"
+    "pie": "¿Mejoraste algo esta semana, aunque sea poco?",
+    "lock_run_id": "48677589054:1",
+    "lock_desde": "2026-12-11 00:01:53"
   }
 ]
