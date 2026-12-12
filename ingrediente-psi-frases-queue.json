@@ -741,9 +741,10 @@
     "publicar_en": "2026-12-11T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/133_Linus_Pauling.png",
     "pie": "Para tener una buena idea no hace falta esperar la iluminación, hace falta producir muchas ideas mediocres hasta que una se destaque.\n\n¿Cuántas ideas descartaste antes de llegar a la última que usaste?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "48909800447:1",
-    "lock_desde": "2026-12-12 01:01:29"
+    "lock_desde": "2026-12-12 01:01:29",
+    "publicado": "2026-12-12 01:01:49"
   },
   {
     "fecha": "2026-12-12",
