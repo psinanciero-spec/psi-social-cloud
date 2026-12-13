@@ -774,9 +774,10 @@
     "publicar_en": "2026-12-13T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/136_Ken_Robinson.png",
     "pie": "Si necesitás la garantía de que algo va a salir bien antes de intentarlo, nunca vas a crear nada que no exista ya.\n\n¿Qué no probaste todavía por miedo a que no salga perfecto?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "49101276133:1",
-    "lock_desde": "2026-12-13 11:01:22"
+    "lock_desde": "2026-12-13 11:01:22",
+    "publicado": "2026-12-13 11:01:38"
   },
   {
     "fecha": "2026-12-13",
