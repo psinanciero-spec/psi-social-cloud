@@ -763,7 +763,9 @@
     "publicar_en": "2026-12-12T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/135_Erich_Fromm.png",
     "pie": "Ser creativo implica soltar la certeza de que ya sabés cómo son las cosas. Mientras sostengas esa certeza con fuerza, no hay espacio para nada nuevo.\n\n¿Qué certeza tuya te está tapando una idea mejor?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "49048684303:1",
+    "lock_desde": "2026-12-13 01:01:23"
   },
   {
     "fecha": "2026-12-13",
