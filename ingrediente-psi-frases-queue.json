@@ -785,9 +785,10 @@
     "publicar_en": "2026-12-13T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/137_Ken_Robinson_2.png",
     "pie": "Solemos tratar la creatividad como un lujo y la alfabetización como una necesidad. En la práctica, las dos son herramientas para resolver problemas que todavía no tienen solución.\n\n¿En qué parte de tu día usás más la creatividad de lo que creés?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "49188705044:1",
-    "lock_desde": "2026-12-14 01:01:38"
+    "lock_desde": "2026-12-14 01:01:38",
+    "publicado": "2026-12-14 01:01:55"
   },
   {
     "fecha": "2026-12-14",
