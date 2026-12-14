@@ -796,9 +796,10 @@
     "publicar_en": "2026-12-14T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/138_Edward_de_Bono.png",
     "pie": "Mirar las cosas de otra manera no es un don, es dejar de repetir el patrón automático con el que siempre las resolviste.\n\n¿Qué problema seguís resolviendo siempre de la misma forma, aunque no te esté funcionando?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "49270814261:1",
-    "lock_desde": "2026-12-14 11:02:47"
+    "lock_desde": "2026-12-14 11:02:47",
+    "publicado": "2026-12-14 11:03:03"
   },
   {
     "fecha": "2026-12-14",
