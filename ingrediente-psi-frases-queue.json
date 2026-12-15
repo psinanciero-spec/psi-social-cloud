@@ -818,7 +818,9 @@
     "publicar_en": "2026-12-15T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/140_Mary_Lou_Cook.png",
     "pie": "La creatividad no es un talento especial, es el permiso que te das para probar, romper reglas y equivocarte sin que se derrumbe todo.\n\n¿Qué regla propia te estás tomando demasiado en serio?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "49524545991:1",
+    "lock_desde": "2026-12-15 11:01:48"
   },
   {
     "fecha": "2026-12-15",
