@@ -840,7 +840,9 @@
     "publicar_en": "2026-12-16T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/142_Pablo_Picasso_2.png",
     "pie": "De chicos hacemos cualquier cosa sin preguntarnos si está bien hecha. De grandes necesitamos permiso para volver a esa libertad.\n\n¿Qué hacías de chico sin miedo al juicio y dejaste de hacer?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "49780894847:1",
+    "lock_desde": "2026-12-16 11:01:21"
   },
   {
     "fecha": "2026-12-16",
