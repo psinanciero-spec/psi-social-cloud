@@ -829,7 +829,9 @@
     "publicar_en": "2026-12-15T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/141_Pablo_Picasso.png",
     "pie": "Hacer solo lo que ya sabés hacer te mantiene cómodo, pero no te hace crecer. Lo que no sabés hacer todavía es justamente donde está el aprendizaje.\n\n¿Qué estás evitando hacer porque todavía no lo sabés hacer bien?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "49688678095:1",
+    "lock_desde": "2026-12-16 01:01:30"
   },
   {
     "fecha": "2026-12-16",
