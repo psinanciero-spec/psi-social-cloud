@@ -851,7 +851,9 @@
     "publicar_en": "2026-12-16T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/143_Salvador_Dali.png",
     "pie": "Buscar la perfección antes de mostrar algo es una forma de nunca mostrarlo. La perfección no es un punto de llegada, es la excusa perfecta para seguir postergando.\n\n¿Qué tenés guardado esperando la versión perfecta que nunca llega?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "49946589495:1",
+    "lock_desde": "2026-12-17 01:01:30"
   },
   {
     "fecha": "2026-12-17",
