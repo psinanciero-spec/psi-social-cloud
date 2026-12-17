@@ -862,9 +862,10 @@
     "publicar_en": "2026-12-17T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/144_Marcel_Proust.png",
     "pie": "No hace falta cambiar de escenario para ver algo distinto. A veces alcanza con mirar lo de siempre con otros ojos.\n\n¿Qué parte de tu rutina dejaste de ver hace tiempo?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "50037251836:1",
-    "lock_desde": "2026-12-17 11:02:02"
+    "lock_desde": "2026-12-17 11:02:02",
+    "publicado": "2026-12-17 11:02:17"
   },
   {
     "fecha": "2026-12-17",
