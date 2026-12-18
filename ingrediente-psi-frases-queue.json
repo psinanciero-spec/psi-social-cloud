@@ -873,9 +873,10 @@
     "publicar_en": "2026-12-17T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/145_ImpactoEterno.png",
     "pie": "Quedarte donde estás también tiene un costo, solo que no se nota tan rápido como el de moverte. Se paga despacio, en forma de oportunidades que no pasaron.\n\n¿Qué te está costando más quedarte quieto que avanzar?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "50197344837:1",
-    "lock_desde": "2026-12-18 01:01:55"
+    "lock_desde": "2026-12-18 01:01:55",
+    "publicado": "2026-12-18 01:02:11"
   },
   {
     "fecha": "2026-12-18",
