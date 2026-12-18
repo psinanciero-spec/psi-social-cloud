@@ -884,7 +884,9 @@
     "publicar_en": "2026-12-18T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/146_Proximo_movimiento.png",
     "pie": "Lo que hiciste mal ya pasó. Lo único que todavía podés controlar es el próximo paso que das.\n\n¿Seguís mirando tu último error en vez de pensar tu próximo movimiento?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "50281294411:1",
+    "lock_desde": "2026-12-18 11:01:37"
   },
   {
     "fecha": "2026-12-18",
