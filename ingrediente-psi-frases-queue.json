@@ -895,7 +895,9 @@
     "publicar_en": "2026-12-18T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/147_Productividad.png",
     "pie": "Estar ocupado todo el día no es lo mismo que estar avanzando. Muchas veces el problema no es hacer más, es sacar lo que sobra.\n\n¿Qué tenés en tu lista que en realidad no necesita existir?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "50422130959:1",
+    "lock_desde": "2026-12-19 01:01:38"
   },
   {
     "fecha": "2026-12-19",
