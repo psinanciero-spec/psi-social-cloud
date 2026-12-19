@@ -906,9 +906,10 @@
     "publicar_en": "2026-12-19T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/148_Proverbio_chino.png",
     "pie": "Ir despacio igual te mueve. Quedarte quieto por miedo a ir despacio es lo único que realmente te deja en el mismo lugar.\n\n¿Qué dejaste de intentar por no poder hacerlo rápido?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "50479166706:1",
-    "lock_desde": "2026-12-19 11:01:36"
+    "lock_desde": "2026-12-19 11:01:36",
+    "publicado": "2026-12-19 11:01:51"
   },
   {
     "fecha": "2026-12-19",
