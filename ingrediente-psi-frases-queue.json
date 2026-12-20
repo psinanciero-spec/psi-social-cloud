@@ -917,9 +917,10 @@
     "publicar_en": "2026-12-19T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/149_Hobby_negocio.png",
     "pie": "No todo lo que te gusta tiene que convertirse en negocio, y está bien. Pero si esperás que el mundo te pague por algo, tiene que resolverle algo a otro, no solo gustarte a vos.\n\n¿Lo que querés emprender, a quién más le resuelve algo además de a vos?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "50562404457:1",
-    "lock_desde": "2026-12-20 01:01:24"
+    "lock_desde": "2026-12-20 01:01:24",
+    "publicado": "2026-12-20 01:01:40"
   },
   {
     "fecha": "2026-12-20",
