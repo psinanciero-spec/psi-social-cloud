@@ -928,9 +928,10 @@
     "publicar_en": "2026-12-20T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/150_A_veces.png",
     "pie": "Los resultados no llegan por la intensidad de un buen día, llegan por sostener algo incluso los días en que no tenés ganas.\n\n¿Qué estás haciendo 'a veces' que necesitarías hacer siempre para que funcione?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "50616447451:1",
-    "lock_desde": "2026-12-20 11:01:25"
+    "lock_desde": "2026-12-20 11:01:25",
+    "publicado": "2026-12-20 11:01:41"
   },
   {
     "fecha": "2026-12-20",
