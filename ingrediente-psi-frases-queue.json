@@ -950,7 +950,9 @@
     "publicar_en": "2026-12-21T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/152_Actitud.png",
     "pie": "Podés tener la estrategia perfecta, pero si la sotenés con mala actitud ante el primer obstáculo, no te sirve de nada.\n\n¿Con qué actitud estás encarando lo que tenés pendiente hoy?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "50785740687:1",
+    "lock_desde": "2026-12-21 11:02:30"
   },
   {
     "fecha": "2026-12-21",
