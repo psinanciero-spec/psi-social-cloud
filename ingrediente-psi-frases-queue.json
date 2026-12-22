@@ -961,9 +961,10 @@
     "publicar_en": "2026-12-21T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/153_Hamid_Bolivar.png",
     "pie": "El precio se olvida rápido. Lo que queda grabado es cómo te sentiste tratado en el proceso.\n\n¿Cómo tratás vos a quien confía en lo que hacés?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "50940421104:1",
-    "lock_desde": "2026-12-22 01:04:46"
+    "lock_desde": "2026-12-22 01:04:46",
+    "publicado": "2026-12-22 01:05:03"
   },
   {
     "fecha": "2026-12-22",
