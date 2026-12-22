@@ -972,7 +972,9 @@
     "publicar_en": "2026-12-22T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/154_Kesefproject.png",
     "pie": "Arrancar rápido no sirve de nada si no aguantás el tramo largo y aburrido que viene después.\n\n¿Estás construyendo algo pensado para durar, o solo para arrancar bien?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "51040361439:1",
+    "lock_desde": "2026-12-22 11:01:34"
   },
   {
     "fecha": "2026-12-22",
