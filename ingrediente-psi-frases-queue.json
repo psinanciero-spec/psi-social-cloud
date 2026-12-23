@@ -983,9 +983,10 @@
     "publicar_en": "2026-12-22T22:00:00-03:00",
     "archivo": "frases-ingrediente-psi/155_Secreto_del_exito.png",
     "pie": "Tener mil ideas no sirve si no tenés el tiempo ordenado para ejecutar ninguna. La prioridad no es tener más ideas, es organizarte mejor con las que ya tenés.\n\n¿Cuánto de lo que no lográs es, en realidad, un problema de orden y no de capacidad?",
-    "status": "publicando",
+    "status": "published",
     "lock_run_id": "51213915337:1",
-    "lock_desde": "2026-12-23 01:01:25"
+    "lock_desde": "2026-12-23 01:01:25",
+    "publicado": "2026-12-23 01:01:40"
   },
   {
     "fecha": "2026-12-23",
