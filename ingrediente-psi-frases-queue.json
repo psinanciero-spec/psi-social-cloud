@@ -1016,6 +1016,8 @@
     "publicar_en": "2026-12-24T08:00:00-03:00",
     "archivo": "frases-ingrediente-psi/158_No_renuncies.png",
     "pie": "Hay cosas en las que pensás todos los días y sin embargo no mueven ni un centímetro. Ese contraste suele ser la señal más clara de que es momento de actuar.\n\n¿Qué pensás todos los días y todavía no empezaste?",
-    "status": "pending"
+    "status": "publicando",
+    "lock_run_id": "51570826233:1",
+    "lock_desde": "2026-12-24 11:01:31"
   }
 ]
